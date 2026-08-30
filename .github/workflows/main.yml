@@ -1,0 +1,695 @@
+You are the lead developer. Build the entire CineAI Studio application completely from scratch and finish all development tasks yourself.
+
+I do NOT want to manually create files, write code, configure routing, fix build errors, or perform technical setup step-by-step.
+
+Your job is to create, configure, test, debug, and finalize the entire application.
+
+APPLICATION
+
+Name: CineAI Studio
+
+Purpose:
+
+Create a professional AI Video Studio where users can enter a script and turn it into a complete video project with:
+
+- AI script generation
+- Automatic scene creation
+- AI image generation
+- AI video generation
+- AI voice narration
+- Automatic subtitles
+- Background music
+- Video timeline
+- Video preview
+- Video export
+- Project history
+- Credit system
+- User authentication
+- Admin dashboard
+- Mobile-first PWA
+
+IMPORTANT: COMPLETE EVERYTHING YOURSELF
+
+Do not stop after creating a UI.
+
+Do not give me instructions to manually create files.
+
+Do not ask me to configure basic project files.
+
+Do not leave TODO placeholders for core functionality.
+
+Do not leave broken buttons.
+
+Do not create fake successful API responses.
+
+If an external API is unavailable, implement a proper provider interface and clearly labeled demo mode.
+
+Automatically create all required files and folders.
+
+Automatically install required dependencies.
+
+Automatically configure the development environment.
+
+Automatically run the application.
+
+Automatically run the production build.
+
+Automatically detect and fix build errors.
+
+Automatically detect and fix runtime errors.
+
+Automatically fix TypeScript errors.
+
+Automatically fix broken imports.
+
+Automatically fix routing problems.
+
+Automatically test all important pages.
+
+Continue working until the application is in a stable production-ready state.
+
+TECHNOLOGY
+
+Use:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Modern component architecture
+- Responsive mobile-first design
+- PWA support
+
+Use a backend/API layer where required.
+
+Use environment variables for all secrets.
+
+Never expose API keys in frontend code.
+
+DESIGN
+
+Create a premium modern AI SaaS interface.
+
+The application must look professional and polished.
+
+Support:
+
+- Dark mode
+- Light mode
+- Responsive layout
+- Android phones
+- Tablets
+- Desktop
+- Touch-friendly controls
+- Smooth animations
+- Loading indicators
+- Progress indicators
+- Toast notifications
+- Confirmation dialogs
+
+Primary target device: Android mobile.
+
+ROUTES
+
+Create and test these routes:
+
+/
+/login
+/signup
+/forgot-password
+/dashboard
+/create
+/editor
+/projects
+/history
+/settings
+/admin
+
+Every route must work.
+
+Refreshing any route must NOT produce an unexpected 404.
+
+Configure the production server correctly for SPA routing.
+
+Verify direct navigation and browser refresh on every route.
+
+LANDING PAGE
+
+Create:
+
+Hero section:
+
+"CineAI Studio"
+
+"Create Amazing Videos From Your Script"
+
+Buttons:
+
+"Create Video"
+"Try Demo"
+
+Features:
+
+- Script to Video
+- AI Voice
+- AI Visuals
+- Automatic Scenes
+- Automatic Subtitles
+- Background Music
+- Multiple Aspect Ratios
+- Video Export
+
+Add a How It Works section.
+
+AUTHENTICATION
+
+Create:
+
+- Login
+- Signup
+- Logout
+- Forgot password
+- Protected routes
+- Session management
+
+Never store real passwords insecurely.
+
+Prepare authentication architecture for Firebase, Supabase, or another secure provider.
+
+DASHBOARD
+
+Create:
+
+- Create New Video
+- Recent Projects
+- Project thumbnails
+- Project status
+- Duration
+- Search
+- History
+- Credits remaining
+
+SCRIPT GENERATOR
+
+Allow users to:
+
+- Type a script
+- Paste a script
+- Upload TXT
+- Generate script using AI
+- Edit script
+- Save script
+
+Options:
+
+Language:
+English
+Hindi
+Urdu
+Hinglish
+Arabic
+
+Tone:
+
+- Motivational
+- Cinematic
+- Emotional
+- Educational
+- Documentary
+- Storytelling
+
+Duration:
+
+- 30 seconds
+- 60 seconds
+- 2 minutes
+- 5 minutes
+- Custom
+
+AUTOMATIC SCENES
+
+Automatically divide scripts into scenes.
+
+Each scene must have:
+
+- Scene number
+- Narration
+- Visual description
+- Image prompt
+- Video prompt
+- Duration
+- Subtitle
+- Transition
+
+Allow:
+
+- Add
+- Delete
+- Duplicate
+- Reorder
+- Edit
+- Regenerate
+
+AI IMAGE GENERATION
+
+Create a provider architecture for AI image generation.
+
+Styles:
+
+- Cinematic
+- Realistic
+- 3D
+- Anime
+- Cartoon
+- Documentary
+- Historical
+- Fantasy
+- Photorealistic
+
+Aspect ratios:
+
+16:9
+9:16
+1:1
+
+Show real loading, success and error states.
+
+AI VIDEO GENERATION
+
+Create a replaceable provider architecture.
+
+Support generation status:
+
+- Queued
+- Processing
+- Completed
+- Failed
+
+Include:
+
+- Progress
+- Retry
+- Cancel where supported
+
+Never falsely claim that a video was generated.
+
+AI VOICE
+
+Create TTS provider architecture.
+
+Support:
+
+- Male voice
+- Female voice
+- Hindi
+- English
+- Urdu
+- Arabic
+- Speed
+- Pitch
+- Emotion
+
+Buttons:
+
+Generate Voice
+Preview Voice
+
+SUBTITLES
+
+Create automatic subtitles.
+
+Options:
+
+- Font
+- Size
+- Position
+- Animation
+- Background
+- Alignment
+
+Presets:
+
+Classic
+Modern
+Bold
+Cinematic
+Social Media
+
+MUSIC
+
+Allow:
+
+- Royalty-free demo music
+- User uploads
+- Volume
+- Fade in
+- Fade out
+- Loop
+
+Do not include copyrighted music.
+
+TIMELINE
+
+Create:
+
+- Scene track
+- Visual track
+- Voice track
+- Music track
+- Subtitle track
+
+Allow scene reordering and duration changes.
+
+Make the timeline mobile-friendly and horizontally scrollable.
+
+VIDEO PREVIEW
+
+Controls:
+
+- Play
+- Pause
+- Previous
+- Next
+- Seek
+- Fullscreen
+- Volume
+
+Support:
+
+16:9
+9:16
+1:1
+
+VIDEO SETTINGS
+
+Aspect ratio:
+
+16:9
+9:16
+1:1
+
+Resolution:
+
+720p
+1080p
+
+FPS:
+
+24
+30
+60
+
+Quality:
+
+Standard
+High
+
+EXPORT
+
+Create an export screen.
+
+Show:
+
+- Rendering progress
+- Current scene
+- Progress percentage
+- Preview
+- Download
+
+If server-side rendering is needed, implement the architecture.
+
+Do not fake rendering.
+
+CREDIT SYSTEM
+
+Create an internal credit system.
+
+Default example:
+
+Script generation = 1 credit
+Image generation = 2 credits
+Voice generation = 2 credits
+Video generation = configurable
+
+Show:
+
+Credits Remaining
+
+There must be NO forced wallet or payment/deposit system.
+
+When credits reach zero:
+
+"You have reached your generation limit."
+
+Admin must be able to change credit limits.
+
+PROJECT HISTORY
+
+Store:
+
+- Thumbnail
+- Name
+- Created date
+- Modified date
+- Duration
+- Status
+
+Actions:
+
+- Open
+- Rename
+- Duplicate
+- Delete
+- Download
+
+SETTINGS
+
+Create:
+
+Profile
+Appearance
+Language
+Notifications
+Security
+Logout
+
+ADMIN
+
+Create secure admin functionality.
+
+Admin can:
+
+- View users
+- View projects
+- View usage
+- Add credits
+- Remove credits
+- Change credit limits
+- Disable users
+- View system status
+- Configure AI providers
+- View errors
+
+Protect admin routes.
+
+API ARCHITECTURE
+
+Create:
+
+scriptService
+imageService
+videoService
+voiceService
+projectService
+creditService
+
+Use replaceable provider interfaces.
+
+Environment variables:
+
+AI_API_KEY
+TTS_API_KEY
+VIDEO_API_KEY
+DATABASE_URL
+AUTH_SECRET
+
+Never expose these in client-side code.
+
+FILE UPLOADS
+
+Support:
+
+TXT
+Images
+Audio
+Supported video
+
+Validate file type and file size.
+
+Show upload progress.
+
+PWA
+
+Make CineAI Studio installable on Android.
+
+Create:
+
+- Web manifest
+- Icons
+- Service worker
+- Offline fallback
+- Installable PWA
+
+SECURITY
+
+Implement:
+
+- Authentication
+- Authorization
+- Input validation
+- Secure API handling
+- Server-side secrets
+- Rate-limit architecture
+- Protected admin routes
+
+ERROR HANDLING
+
+Every operation must have:
+
+Loading
+Success
+Error
+Retry
+
+Use user-friendly messages.
+
+Never expose raw stack traces.
+
+DEMO MODE
+
+Create a clearly labeled Demo Mode.
+
+If real AI providers are not configured:
+
+- The UI must still work
+- Use sample/demo assets
+- Clearly label them as DEMO
+- Never pretend demo output is real AI output
+
+DATABASE
+
+Create a clean database abstraction for:
+
+Users
+Projects
+Scenes
+Assets
+Credits
+Usage
+Settings
+
+Make it easy to connect to a real database provider.
+
+FILE STRUCTURE
+
+Create a professional structure:
+
+src/
+components/
+pages/
+layouts/
+services/
+hooks/
+utils/
+types/
+contexts/
+assets/
+
+server/
+routes/
+services/
+providers/
+middleware/
+
+public/
+
+Create reusable components.
+
+README
+
+Automatically create a complete README containing:
+
+- Features
+- Technology
+- Installation
+- Development
+- Production build
+- Environment variables
+- AI provider setup
+- Authentication
+- Database
+- Deployment
+- PWA
+
+TESTING
+
+Before declaring completion, automatically:
+
+1. Install dependencies.
+2. Start the application.
+3. Run production build.
+4. Test all routes.
+5. Test navigation.
+6. Test page refresh.
+7. Test mobile layout.
+8. Test authentication.
+9. Test dashboard.
+10. Test project creation.
+11. Test script generation flow.
+12. Test scene editor.
+13. Test credit system.
+14. Test file upload.
+15. Test settings.
+16. Test admin protection.
+17. Check browser console.
+18. Fix all errors.
+19. Fix all broken links.
+20. Fix all unexpected 404 errors.
+21. Verify production build again.
+
+DEPLOYMENT
+
+Prepare the project for deployment on Replit.
+
+Configure the application so that:
+
+- Production build works
+- SPA routes work after refresh
+- Static assets load correctly
+- Environment variables are supported
+- PWA works
+- No unexpected 404 occurs
+
+Do not require me to manually configure basic deployment files.
+
+FINAL REQUIREMENT
+
+Do all development work yourself.
+
+Build the actual application.
+
+Test it.
+
+Fix errors.
+
+Run the production build again after fixes.
+
+Only consider the task complete when CineAI Studio is working, responsive, stable, and deployment-ready.
+
+At the end, give me only:
+
+1. Preview URL
+2. Current status
+3. Any API keys that are still required
+
+Do not give me a long list of manual coding instructions.
